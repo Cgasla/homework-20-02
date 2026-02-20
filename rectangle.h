@@ -6,14 +6,13 @@ struct Point {
     double x;
     double y;
 };
-class triangle {
+class rectangle {
     private:
-    Point p[3];
+    Point p[4];
     int x1;
     int y1;
 public:
-    triangle(Point a, Point b, Point c);
-    bool existence();
+    rectangle(Point a, Point b, Point c, Point d);
     void perimeter();
     void area();
     void in_point(double x1, double y1);
