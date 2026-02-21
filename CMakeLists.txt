@@ -4,8 +4,6 @@ project(untitled6)
 set(CMAKE_CXX_STANDARD 20)
 
 add_executable(untitled6 main.cpp
-        tickets.cpp
-        tickets.h
-        museum.cpp
-        museum.h
+        student.cpp
+        student.h
 )
