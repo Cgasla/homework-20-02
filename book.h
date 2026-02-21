@@ -8,15 +8,16 @@
 #include <iostream>
 using namespace std;
 
-
 class book {
 private:
-    string name;
-    string author;
+    string title;
 public:
-    book(const string& name, const string& author = "");
-    void print();
+    book();
+    book(string title);
+    string gettitle();
+    void settitle(string title);
 };
+
 
 
 #endif //UNTITLED4_BOOK_H

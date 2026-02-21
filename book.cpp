@@ -3,18 +3,16 @@
 #include <string>
 using namespace std;
 
-book::book(const string& name, const string& author) {
-    if (name.empty()) {
-        throw invalid_argument("name is empty");
-    }
-    this -> name = name;
-    this -> author = author;
+book::book() {
+    this->title = "";
 }
-void book::print() {
-    if (author.empty()) {
-        cout<<"name: "<<name<<endl;
-    }
-    else {
-        cout<<"author: "<<author<<"name: "<<name<<endl;
-    }
+
+book::book(string title) {
+    this->title = title;
+}
+string book::gettitle() {
+    return this->title;
+}
+void book::settitle(string title) {
+    this->title = title;
 }

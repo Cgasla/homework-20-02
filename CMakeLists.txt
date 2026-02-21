@@ -6,4 +6,6 @@ set(CMAKE_CXX_STANDARD 20)
 add_executable(untitled4 main.cpp
         book.cpp
         book.h
+        library.cpp
+        library.h
 )

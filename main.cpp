@@ -1,13 +1,15 @@
 #include <iostream>
 #include <string>
 #include "book.h"
+#include "library.h"
 using namespace std;
 int main() {
-    book shevchenko("Kobzar", "Taras Shevchenko");
-    shevchenko.print();
-    book my("my poetry");
-    my.print();
-
-
+    library lib("City library");
+    lib.addBook("Kobzar");
+    lib.addBook("Harry Poter");
+    lib.showBooks();
+    lib.removeBook("Kobzar");
+    lib.showBooks();
     return 0;
+ 0;
 }
